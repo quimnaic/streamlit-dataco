@@ -10,14 +10,13 @@
 - `Poster_ACA1_Grupo_6_DataCo_ML.pdf` (y editable `Poster_Editable_ACA1_Grupo_6_DataCo_ML.pptx`): **Póster Infográfico Académico oficial para entregar en C Digital**.
 - `Libreto_Video_ACA1_ML_DataCo_Grupo_6.docx`: Guion cronometrado (4:20 min) para los 5 integrantes con demo en vivo.
 
+## Enlaces Oficiales Publicados
+- **Aplicación Interactiva en Vivo (Streamlit Cloud):** https://app-dataco-fbkmgcteuvsrnsd2ehzrx2.streamlit.app/
+- **Repositorio de Código Fuente y Modelos (GitHub):** https://github.com/quimnaic/streamlit-dataco
+
 ## Ejecución Local
 Doble clic en `ejecutar_app.bat` o ejecutar en terminal:
 ```bash
 pip install -r requirements.txt
 python -m streamlit run app.py
 ```
-
-## Despliegue Rápido en GitHub + Streamlit Community Cloud
-1. Subir esta carpeta a un repositorio público de GitHub (nota: `models/` ya contiene los modelos entrenados livianos listos para producción, por lo que `app.py` corre instantáneamente en Streamlit Cloud sin necesidad de subir el CSV crudo de 95 MB).
-2. En [share.streamlit.io](https://share.streamlit.io), conectar el repositorio seleccionando `app.py` como archivo principal.
-3. Abrir `Poster_Editable_ACA1_Grupo_6_DataCo_ML.pptx`, reemplazar los 3 enlaces públicos en el recuadro inferior derecho (GitHub, Streamlit Cloud y YouTube) y guardar como PDF (`Poster_ACA1_Grupo_6_DataCo_ML.pdf`) para subirlo a **C Digital**.
