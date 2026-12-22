@@ -1,0 +1,19 @@
+# Excluir CSV crudo pesado (95 MB) que excede/roza el límite de GitHub y no es necesario para Streamlit Cloud
+data/*.csv
+data/*.zip
+
+# Documentos internos de estudio, práctica y borradores editables del equipo
+Curso_Completo_Teoria_y_Practica_ML_Redes_Neuronales_y_Streamlit.docx
+Guia_Estudio_y_Temario_Completo_ACA1_ML.docx
+Laboratorio_Practico_Guiado_ML_DL.ipynb
+Libreto_Video_ACA1_ML_DataCo_Grupo_6.docx
+Poster_Editable_ACA1_Grupo_6_DataCo_ML.pptx
+ejecutar_app.bat
+
+# Archivos temporales de Python / Jupyter / Windows / Office
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+~$*
+.DS_Store
+Thumbs.db
