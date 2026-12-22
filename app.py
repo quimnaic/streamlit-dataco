@@ -19,7 +19,7 @@ st.markdown("""
 <style>
     .block-container { padding-top: 1.4rem; padding-bottom: 1.5rem; }
     .hero-banner {
-        background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #047857 100%);
+        background: linear-gradient(135deg, #84BD00 0%, #007A33 100%);
         padding: 1.35rem 1.8rem;
         border-radius: 14px;
         color: white;
