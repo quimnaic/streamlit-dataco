@@ -17,7 +17,7 @@ st.markdown("""
 <style>
     .block-container { padding-top: 1.5rem; padding-bottom: 1.5rem; }
     .header-box {
-        background-color: #1B365D;
+        background-color: linear-gradient(135deg, #84BD00 0%, #007A33 100%);
         padding: 1.1rem 1.5rem;
         border-radius: 6px;
         color: #FFFFFF;
